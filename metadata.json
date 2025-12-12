@@ -1,0 +1,5 @@
+{
+  "name": "Algorithm Visualizer",
+  "description": "A step-by-step visualization of a specific pseudocode algorithm calculating Min, Max, Sum, and Mean.",
+  "requestFramePermissions": []
+}
